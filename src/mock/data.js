@@ -2,7 +2,7 @@ import { nanoid } from 'nanoid';
 
 // HEAD DATA
 export const headData = {
-  title: 'Eric McNiece | DevOps Engineer', // e.g: 'Name | Developer'
+  title: 'Eric McNiece | DevOps Engineering', // e.g: 'Name | Developer'
   lang: 'en', // e.g: en, es, fr, jp
   description: 'Exploring IoT, DevOps and electronics', // e.g: Welcome to my website
 };

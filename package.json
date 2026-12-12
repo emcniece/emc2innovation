@@ -23,29 +23,28 @@
     "gatsby-plugin-sharp": "^5.16.0",
     "gatsby-source-filesystem": "^5.16.0",
     "gatsby-transformer-sharp": "^5.16.0",
-    "nanoid": "^3.1.10",
+    "nanoid": "^6.0.2",
     "prop-types": "^15.7.2",
-    "react": "^18.3.1",
+    "react": "^19.3.1",
     "react-awesome-reveal": "^5.0.0",
-    "react-bootstrap": "^1.6.8",
-    "react-dom": "^18.3.1",
+    "react-bootstrap": "^2.10.10",
+    "react-dom": "^19.3.1",
     "react-github-btn": "^1.4.0",
     "react-scroll": "^1.9.3",
     "sass": "^1.109.0"
   },
   "devDependencies": {
     "babel-eslint": "^10.1.0",
-    "eslint": "7.2.0",
-    "eslint-config-airbnb": "^18.2.0",
-    "eslint-config-prettier": "^6.11.0",
-    "eslint-plugin-import": "^2.21.2",
-    "eslint-plugin-jsx-a11y": "^6.3.1",
-    "eslint-plugin-prettier": "^3.1.4",
-    "eslint-plugin-react": "^7.20.0",
-    "eslint-plugin-react-hooks": "^4.0.4",
+    "eslint": "^7.32.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^4.6.2",
     "husky": "^4.2.5",
-    "lint-staged": "^10.2.11",
-    "prettier": "^2.0.5"
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2"
   },
   "repository": {
     "type": "git",
@@ -62,11 +61,10 @@
   "lint-staged": {
     "*.+(js|jsx)": [
       "eslint --fix",
-      "git add"
+      "prettier --write"
     ],
-    "*.+(json|css|md)": [
-      "prettier --write",
-      "git add"
+    "*.+(json|css|scss|md)": [
+      "prettier --write"
     ]
   }
 }

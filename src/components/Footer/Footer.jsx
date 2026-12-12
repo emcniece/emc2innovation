@@ -38,7 +38,7 @@ const Footer = () => {
         </div>
         <hr />
         <p className="footer__text">
-          © 2008-{new Date().getFullYear()} - {' '}
+          © 2008-{new Date().getFullYear()} -{' '}
           <a href="https://github.com/emcniece" target="_blank" rel="noopener noreferrer">
             Eric McNiece
           </a>

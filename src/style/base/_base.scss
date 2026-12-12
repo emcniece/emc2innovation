@@ -6,3 +6,8 @@ body {
   font-family: 'Montserrat', sans-serif;
   text-align: center;
 }
+
+img,
+.gatsby-image-wrapper {
+  border-radius: $border-radius;
+}

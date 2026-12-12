@@ -21,43 +21,70 @@ export const aboutData = {
   paragraphOne: '',
   paragraphTwo: '',
   paragraphThree: '',
-  //resume: 'https://www.resumemaker.online/es.php', // if no resume, the button will not show up
+  // resume: 'https://www.resumemaker.online/es.php', // if no resume, the button will not show up
 };
 
 // PROJECTS DATA
 export const projectsData = [
   {
     id: nanoid(),
-    img: 'lamply.jpg',
-    title: 'Advanced WordPress Stack',
-    info: 'Containerized WordPress with multi-layer asset & opcode caching, scalable database configuration, SSL forwarding and reverse proxy support.',
-    info2: 'PHP7, PHP-FPM, Nginx, Redis, HyperDB + MariaDB',
-    url: 'https://github.com/emcniece/docker-wordpress',
+    img: 'minutes.jpg',
+    title: 'minutes',
+    info: 'Records public council meetings with no host needed: it finds meetings on municipal calendars, joins Zoom or YouTube streams, survives drops, and publishes one chaptered video with a searchable, speaker-labelled transcript the same night.',
+    info2: 'TypeScript, Chromium, ffmpeg, WhisperX. Covers Langford, Colwood and Saanich councils.',
+    url: 'https://minutes.opengovlangford.org',
+    repo: 'https://github.com/LangfordOGSociety/minutes',
+  },
+  {
+    id: nanoid(),
+    img: 'android-trigger.jpg',
+    title: 'Android Trigger',
+    info: 'A native Android automation app that runs actions when OS events happen: for example, sending an HTTP request when an SMS matches a pattern. A free, open-source take on MacroDroid.',
+    info2: 'Kotlin. Available on F-Droid and IzzyOnDroid.',
+    url: 'https://github.com/emcniece/android-trigger',
     repo: '', // if no repo, the button will not show up
   },
   {
     id: nanoid(),
-    img: 'lamply.jpg',
-    title: 'Cordova RSSI Plugin',
-    info: 'A Cross-platform WiFi Received Signal Strength Indicator plugin for Android and iOS.',
-    info2: 'Sponsored by CNY Apps.',
-    url: 'https://github.com/emcniece/cordova-plugin-rssi',
-    repo: '', // if no repo, the button will not show up
+    img: 'ganttlet.jpg',
+    title: 'Ganttlet',
+    info: 'A free Gantt chart tool that runs entirely in the browser, no signup required. Drag-to-schedule, task dependencies, undo/redo, CSV and Google Sheets import, and PNG export.',
+    info2: 'TypeScript, frappe-gantt. Optional accounts add cloud save and sharing.',
+    url: 'https://ganttlet.emc2.build',
+    repo: 'https://github.com/emcniece/ganttlet',
   },
   {
     id: nanoid(),
-    img: 'lamply.jpg',
-    title: 'RGON Proxy',
-    info: 'A dynamic distributed reverse proxy and load balancer for the Rancher 1.6 container orchestration platform.',
-    info2: 'Deprecated by Traefik and Istio, but was pretty cool while it lasted.',
-    url: 'https://github.com/CausticLab/rgon-proxy',
-    repo: '', // if no repo, the button will not show up
+    img: 'marginalia.jpg',
+    title: 'Marginalia',
+    info: 'A Firefox extension that brings Claude into a docked sidebar: analyze a selection, a whole page, or a Reddit thread without leaving the tab, using custom analysis profiles.',
+    info2: 'TypeScript, React, WebExtensions, Anthropic SDK',
+    url: 'https://github.com/emcniece/Marginalia',
+    repo: '',
+  },
+  {
+    id: nanoid(),
+    img: 's3-summary.jpg',
+    title: 's3-summary',
+    info: "A CLI for finding out where an AWS S3 bill is going. It tallies every bucket's sizes, storage classes and object ages, then recommends storage-class transitions based on AWS's cost breakpoints.",
+    info2: 'Go, AWS SDK v2. Multi-arch Docker images on GHCR.',
+    url: 'https://github.com/emcniece/s3-summary',
+    repo: '',
+  },
+  {
+    id: nanoid(),
+    img: 'bchydro.jpg',
+    title: 'BCHydro API',
+    info: 'A Python library for pulling electricity usage and cost data from a BC Hydro account, with a companion Home Assistant sensor for energy dashboards.',
+    info2: 'Python, asyncio. Published on PyPI.',
+    url: 'https://pypi.org/project/bchydro/',
+    repo: 'https://github.com/emcniece/bchydro',
   },
 ];
 
 // CONTACT DATA
 export const contactData = {
-  cta: 'I\'m always open to project questions and collaboration.',
+  cta: "I'm always open to project questions and collaboration.",
   btn: 'Drop me a line',
   email: 'hello@emc2innovation.com',
 };

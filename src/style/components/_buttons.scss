@@ -45,7 +45,9 @@
     padding: 2px;
     border-radius: inherit;
     background: linear-gradient(135deg, $primary-color 0%, $secondary-color 100%);
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
     pointer-events: none;

@@ -17,6 +17,13 @@ updates:
     groups:
       npm-minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # Gatsby 5 bundles its own ESLint 7 setup, and ESLint 8+ conflicts with it.
+      - dependency-name: eslint
+        update-types: ['version-update:semver-major']
+      # eslint-config-airbnb 19 (its latest) requires eslint-plugin-react-hooks 4.
+      - dependency-name: eslint-plugin-react-hooks
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /

@@ -2,6 +2,19 @@ html {
   font-size: 62.5%;
 }
 
+// Bootstrap 5 sizes gutters in rem; with the 62.5% root above that halves them.
+// Keep Bootstrap 4's 30px gutters and its link blue.
+.container,
+.container-fluid,
+.row {
+  --bs-gutter-x: 30px;
+}
+
+:root {
+  --bs-link-color-rgb: 0, 123, 255;
+  --bs-link-hover-color-rgb: 0, 86, 179;
+}
+
 body {
   font-family: 'Montserrat', sans-serif;
   text-align: center;

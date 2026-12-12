@@ -1,3 +1,6 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
 #projects {
   background-color: $white-color;
   color: $dark-blue-text;

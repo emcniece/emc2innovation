@@ -1,3 +1,6 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
 #hero {
   min-height: 90vh;
   height: 90vh;

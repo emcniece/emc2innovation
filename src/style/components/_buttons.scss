@@ -1,3 +1,6 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
 /* Call to Action Button */
 .cta-btn {
   display: inline-block;

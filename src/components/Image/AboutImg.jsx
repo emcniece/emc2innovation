@@ -24,11 +24,7 @@ const AboutImg = ({ filename, alt }) => {
   if (!image) return null;
 
   return (
-    <GatsbyImage
-      className="rounded shadow-lg"
-      alt={alt}
-      image={getImage(image.node.childImageSharp)}
-    />
+    <GatsbyImage className="shadow-lg" alt={alt} image={getImage(image.node.childImageSharp)} />
   );
 };
 

@@ -28,6 +28,15 @@ export const aboutData = {
 export const projectsData = [
   {
     id: nanoid(),
+    img: 'minutes.jpg',
+    title: 'minutes',
+    info: 'Records public council meetings with no host needed: it finds meetings on municipal calendars, joins Zoom or YouTube streams, survives drops, and publishes one chaptered video with a searchable, speaker-labelled transcript the same night.',
+    info2: 'TypeScript, Chromium, ffmpeg, WhisperX. Covers Langford, Colwood and Saanich councils.',
+    url: 'https://minutes.opengovlangford.org',
+    repo: 'https://github.com/LangfordOGSociety/minutes',
+  },
+  {
+    id: nanoid(),
     img: 'android-trigger.jpg',
     title: 'Android Trigger',
     info: 'A native Android automation app that runs actions when OS events happen: for example, sending an HTTP request when an SMS matches a pattern. A free, open-source take on MacroDroid.',

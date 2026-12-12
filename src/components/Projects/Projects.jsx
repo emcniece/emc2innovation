@@ -1,5 +1,4 @@
 import React, { useContext, useEffect, useState } from 'react';
-import Tilt from 'react-parallax-tilt';
 import { Container, Row, Col } from 'react-bootstrap';
 import Fade from '../Fade/Fade';
 import PortfolioContext from '../../context/context';
@@ -87,18 +86,9 @@ const Projects = () => {
                         aria-label="Project Link"
                         rel="noopener noreferrer"
                       >
-                        <Tilt
-                          tiltMaxAngleX={8}
-                          tiltMaxAngleY={8}
-                          perspective={1000}
-                          scale={1}
-                          transitionSpeed={300}
-                          transitionEasing="cubic-bezier(.03,.98,.52,.99)"
-                        >
-                          <div data-tilt className="thumbnail rounded">
-                            <ProjectImg alt={title} filename={img} />
-                          </div>
-                        </Tilt>
+                        <div className="thumbnail">
+                          <ProjectImg alt={title} filename={img} />
+                        </div>
                       </a>
                     </div>
                   </Fade>

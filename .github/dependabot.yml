@@ -1,0 +1,32 @@
+# Dependabot version updates. Minor and patch bumps are grouped into one PR per
+# ecosystem each week and merged automatically once the build passes
+# (.github/workflows/dependabot-auto-merge.yml). Major bumps get their own PRs
+# and wait for a human.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '06:00'
+      timezone: America/Vancouver
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: deps
+    groups:
+      npm-minor-and-patch:
+        update-types: [minor, patch]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '06:00'
+      timezone: America/Vancouver
+    commit-message:
+      prefix: ci
+    groups:
+      actions-minor-and-patch:
+        update-types: [minor, patch]

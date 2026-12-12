@@ -1,3 +1,6 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
 @import url('https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap');
 
 h1 {

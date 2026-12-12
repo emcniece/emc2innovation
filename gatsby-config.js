@@ -1,6 +1,15 @@
 module.exports = {
   plugins: [
-    `gatsby-plugin-sass`,
+    {
+      resolve: `gatsby-plugin-sass`,
+      options: {
+        sassOptions: {
+          // The sass-loader bundled with gatsby-plugin-sass only supports
+          // Sass's legacy JS API, so this warning can't be fixed from here.
+          silenceDeprecations: ['legacy-js-api'],
+        },
+      },
+    },
     `gatsby-plugin-image`,
     `gatsby-plugin-sharp`,
     {
@@ -11,7 +20,6 @@ module.exports = {
         checkSupportedExtensions: false,
       },
     },
-    `gatsby-plugin-offline`,
     {
       resolve: `gatsby-source-filesystem`,
       options: {
